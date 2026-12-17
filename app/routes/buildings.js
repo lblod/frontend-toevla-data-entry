@@ -170,6 +170,21 @@ export default class BuildingsRoute extends Route {
         title: "Belle Epoque Centrum - Blankenberge",
         widget: "610D14D65E73B500080000B2",
         url: "https://www.belleepoquecentrum.be/toegankelijkheid-belle-epoque-centrum"
+      },
+      {
+        title: "Yper Museum - Ieper",
+        widget: "69F9A00FEAB6760B10E524EF",
+        url: "https://www.ypermuseum.be/nl/bezoek-ypermuseum/deugddoeners-bezoek-op-maat/"
+      },
+      {
+        title: "Liberation Garden - Leopoldsburg",
+        widget: "69F99FE0EAB6760B10E524ED",
+        url: "https://www.liberationgarden.be/toegankelijkheid"
+      },
+      {
+        title: "Nationaal Tabaksmuseum - Wervik",
+        widget: "69F9A048EAB6760B10E524F1",
+        url: "https://www.nationaaltabaksmuseum.be/nl/praktisch/toegankelijkheid/"
       }
     ]).sortBy("title");
   }
